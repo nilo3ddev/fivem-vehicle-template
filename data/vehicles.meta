@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CVehicleModelInfo__InitDataList>
+  <residentTxd>vehshare</residentTxd>
+  <residentAnims />
+  <InitDatas>
+    <Item>
+      <modelName>mycar</modelName>
+      <txdName>mycar</txdName>
+      <handlingId>MYCAR</handlingId>
+      <gameName>MYCAR</gameName>
+      <vehicleMakeName>KARIN</vehicleMakeName>
+      <audioNameHash>sultan</audioNameHash>
+      <layout>LAYOUT_STANDARD</layout>
+      <cameraName>DEFAULT_FOLLOW_VEHICLE_CAMERA</cameraName>
+      <wheelScale value="0.293000" />
+      <wheelScaleRear value="0.293000" />
+      <HDTextureDist value="5.000000" />
+      <lodDistances content="float_array">
+        10.000000
+        25.000000
+        50.000000
+        100.000000
+        500.000000
+        500.000000
+      </lodDistances>
+      <flags>FLAG_AVERAGE_CAR FLAG_POOR_CAR</flags>
+      <type>VEHICLE_TYPE_CAR</type>
+      <plateType>VPT_BACK_PLATES</plateType>
+      <dashboardType>VDT_SULTAN</dashboardType>
+      <vehicleClass>VC_SPORT</vehicleClass>
+      <wheelType>VWT_SPORT</wheelType>
+      <!-- copy the remaining tags from the stock vehicle you start from -->
+    </Item>
+  </InitDatas>
+  <txdRelationships>
+    <Item>
+      <parent>vehshare</parent>
+      <child>mycar</child>
+    </Item>
+  </txdRelationships>
+</CVehicleModelInfo__InitDataList>
