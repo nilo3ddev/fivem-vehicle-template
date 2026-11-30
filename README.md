@@ -36,6 +36,7 @@ Each file has a longer write-up, field by field:
 - [carvariations.meta and carcols.meta explained](https://nilo3d.com/guides/carvariations-carcols-meta/)
 - [fxmanifest data_file types for vehicles](https://nilo3d.com/guides/fxmanifest-data-file-vehicles/)
 - [FiveM add-on vehicle not working? Causes and fixes](https://nilo3d.com/guides/fivem-vehicle-troubleshooting/)
+- [FiveM cars: where to get them and what to check before you pay](https://nilo3d.com/guides/fivem-vehicles-buying-guide/)
 
 ## License
 
