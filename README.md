@@ -18,7 +18,7 @@ fivem-vehicle-template/
 1. Copy the folder into your server's `resources` and rename it.
 2. Put your model files in `stream/`: `mycar.yft`, `mycar_hi.yft` and `mycar.ytd`.
 3. Replace `mycar` / `MYCAR` in the four meta files with your model name. The `modelName` must match the `.yft` file name, and `handlingId` must match `handlingName`.
-4. Add `ensure <folder name>` to `server.cfg`, restart, and spawn the vehicle by its model name.
+4. Add `ensure <folder name>` to `server.cfg`, restart, and spawn the vehicle by its model name. Base game cars have model names too: the [FiveM car codes list](https://nilo3d.com/tools/fivem-car-codes/) has all 921 with the game build each one needs.
 
 ## Things that break silently
 
